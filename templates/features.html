@@ -1,0 +1,129 @@
+{% extends "layout.html" %}
+
+{% block title %}Features{% endblock %}
+
+{% block content %}
+
+<section class="page-header">
+    <h1><i class="fa-solid fa-star"></i> Project Features</h1>
+    <p>Powerful features of the AI-based Loan Approval Prediction System.</p>
+</section>
+
+<section class="features-section">
+
+    <div class="feature-grid">
+
+        <div class="feature-card">
+            <i class="fa-solid fa-brain"></i>
+            <h3>Machine Learning</h3>
+            <p>
+                Uses a Random Forest Classifier to predict loan approval with
+                high accuracy.
+            </p>
+        </div>
+
+        <div class="feature-card">
+            <i class="fa-solid fa-bolt"></i>
+            <h3>Fast Prediction</h3>
+            <p>
+                Generates prediction results within seconds.
+            </p>
+        </div>
+
+        <div class="feature-card">
+            <i class="fa-solid fa-shield-halved"></i>
+            <h3>Secure</h3>
+            <p>
+                User information is processed locally without permanent storage.
+            </p>
+        </div>
+
+        <div class="feature-card">
+            <i class="fa-solid fa-chart-column"></i>
+            <h3>High Accuracy</h3>
+            <p>
+                Built using cleaned data and optimized Random Forest training.
+            </p>
+        </div>
+
+        <div class="feature-card">
+            <i class="fa-solid fa-mobile-screen"></i>
+            <h3>Responsive Design</h3>
+            <p>
+                Works seamlessly on desktop, tablet, and mobile devices.
+            </p>
+        </div>
+
+        <div class="feature-card">
+            <i class="fa-solid fa-database"></i>
+            <h3>Clean Dataset</h3>
+            <p>
+                Missing values, duplicates, and outliers are removed before training.
+            </p>
+        </div>
+
+        <div class="feature-card">
+            <i class="fa-solid fa-code"></i>
+            <h3>Flask Backend</h3>
+            <p>
+                Flask connects the trained machine learning model to the web interface.
+            </p>
+        </div>
+
+        <div class="feature-card">
+            <i class="fa-solid fa-user-check"></i>
+            <h3>User Friendly</h3>
+            <p>
+                Simple interface that allows anyone to make predictions easily.
+            </p>
+        </div>
+
+    </div>
+
+</section>
+
+<section class="benefits-section">
+
+    <h2>Why Use This System?</h2>
+
+    <div class="benefit-grid">
+
+        <div class="benefit-card">
+            <h3>✔ Quick Decisions</h3>
+            <p>Reduces manual effort by instantly predicting loan eligibility.</p>
+        </div>
+
+        <div class="benefit-card">
+            <h3>✔ Reliable Model</h3>
+            <p>Random Forest minimizes overfitting and improves prediction stability.</p>
+        </div>
+
+        <div class="benefit-card">
+            <h3>✔ Modern UI</h3>
+            <p>Interactive interface designed using HTML, CSS, Flask and Font Awesome.</p>
+        </div>
+
+        <div class="benefit-card">
+            <h3>✔ Educational Project</h3>
+            <p>Demonstrates the complete Machine Learning deployment workflow.</p>
+        </div>
+
+    </div>
+
+</section>
+
+<section class="cta">
+
+    <h2>Ready to Test the Model?</h2>
+
+    <p>
+        Enter applicant information and receive an instant loan approval prediction.
+    </p>
+
+    <a href="/predict" class="btn">
+        Predict Now
+    </a>
+
+</section>
+
+{% endblock %}

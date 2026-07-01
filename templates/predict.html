@@ -1,0 +1,175 @@
+{% extends "layout.html" %}
+
+{% block title %}
+Loan Prediction
+{% endblock %}
+
+{% block content %}
+
+<section class="predict-section">
+
+    <div class="predict-container">
+
+        <h1>
+            <i class="fa-solid fa-building-columns"></i>
+            Loan Approval Prediction
+        </h1>
+
+        <p>
+            Fill in your financial details below to predict your loan approval status.
+        </p>
+
+        <form action="/predict" method="POST" class="predict-form">
+
+            <!-- Annual Income -->
+            <div class="input-box">
+
+                <label>
+                    <i class="fa-solid fa-indian-rupee-sign"></i>
+                    Annual Income (₹)
+                </label>
+
+                <input
+                    type="number"
+                    name="income"
+                    placeholder="e.g. 500000"
+                    min="1000"
+                    max="100000000"
+                    step="1000"
+                    required>
+
+                <small>Enter your annual income in INR.</small>
+
+            </div>
+
+            <!-- Credit Score -->
+            <div class="input-box">
+
+                <label>
+                    <i class="fa-solid fa-credit-card"></i>
+                    Credit Score
+                </label>
+
+                <input
+                    type="number"
+                    name="credit_score"
+                    placeholder="300 - 900"
+                    min="300"
+                    max="900"
+                    step="1"
+                    required>
+
+                <small>Credit score should be between 300 and 900.</small>
+
+            </div>
+
+            <!-- Loan Amount -->
+            <div class="input-box">
+
+                <label>
+                    <i class="fa-solid fa-money-bill-wave"></i>
+                    Loan Amount (₹)
+                </label>
+
+                <input
+                    type="number"
+                    name="loan_amount"
+                    placeholder="e.g. 300000"
+                    min="1000"
+                    max="100000000"
+                    step="1000"
+                    required>
+
+                <small>Enter the amount of loan requested.</small>
+
+            </div>
+
+            <!-- Years Employed -->
+            <div class="input-box">
+
+                <label>
+                    <i class="fa-solid fa-briefcase"></i>
+                    Years Employed
+                </label>
+
+                <input
+                    type="number"
+                    name="years_employed"
+                    placeholder="e.g. 5"
+                    min="0"
+                    max="50"
+                    step="1"
+                    required>
+
+                <small>Enter total years of employment.</small>
+
+            </div>
+
+            <!-- Buttons -->
+            <div class="button-group">
+
+                <button type="submit" class="btn">
+                    <i class="fa-solid fa-magnifying-glass-chart"></i>
+                    Predict Loan
+                </button>
+
+                <button type="reset" class="btn-secondary">
+                    <i class="fa-solid fa-rotate-right"></i>
+                    Reset
+                </button>
+
+            </div>
+
+        </form>
+
+    </div>
+
+</section>
+
+<section class="tips">
+
+    <h2>Tips to Improve Loan Approval Chances</h2>
+
+    <div class="tips-grid">
+
+        <div class="tip-card">
+
+            <i class="fa-solid fa-chart-line"></i>
+
+            <h3>Maintain a Good Credit Score</h3>
+
+            <p>
+                A higher credit score improves your chances of loan approval.
+            </p>
+
+        </div>
+
+        <div class="tip-card">
+
+            <i class="fa-solid fa-wallet"></i>
+
+            <h3>Stable Income</h3>
+
+            <p>
+                Higher and consistent annual income increases loan eligibility.
+            </p>
+
+        </div>
+
+        <div class="tip-card">
+
+            <i class="fa-solid fa-briefcase"></i>
+
+            <h3>Work Experience</h3>
+
+            <p>
+                Longer employment duration indicates financial stability.
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+{% endblock %}

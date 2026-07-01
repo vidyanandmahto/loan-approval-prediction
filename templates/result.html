@@ -1,0 +1,213 @@
+{% extends "layout.html" %}
+
+{% block title %}
+Prediction Result
+{% endblock %}
+
+{% block content %}
+
+<section class="result-section">
+
+    <div class="result-container">
+
+        {% if status == "approved" %}
+
+        <div class="result-card success">
+
+            <div class="result-icon">
+                <i class="fa-solid fa-circle-check"></i>
+            </div>
+
+            <h1>Loan Approved</h1>
+
+            <p class="message">
+                {{ prediction }}
+            </p>
+
+            {% if probability %}
+            <div class="probability">
+                <h3>Confidence</h3>
+                <div class="progress-bar">
+                    <div class="progress success-bar"
+                         style="width: {{ probability }}%;">
+                    </div>
+                </div>
+
+                <p>{{ probability }}%</p>
+            </div>
+            {% endif %}
+
+            <div class="suggestions">
+
+                <h3>Recommendations</h3>
+
+                <ul>
+
+                    <li>✔ Submit all required documents.</li>
+
+                    <li>✔ Maintain a good repayment history.</li>
+
+                    <li>✔ Stay in touch with your bank representative.</li>
+
+                    <li>✔ Read all loan terms before approval.</li>
+
+                </ul>
+
+            </div>
+
+        </div>
+
+        {% elif status == "rejected" %}
+
+        <div class="result-card danger">
+
+            <div class="result-icon">
+
+                <i class="fa-solid fa-circle-xmark"></i>
+
+            </div>
+
+            <h1>Loan Rejected</h1>
+
+            <p class="message">
+                {{ prediction }}
+            </p>
+
+            {% if probability %}
+            <div class="probability">
+
+                <h3>Model Confidence</h3>
+
+                <div class="progress-bar">
+
+                    <div class="progress danger-bar"
+                         style="width: {{ probability }}%;">
+                    </div>
+
+                </div>
+
+                <p>{{ probability }}%</p>
+
+            </div>
+            {% endif %}
+
+            <div class="suggestions">
+
+                <h3>Suggestions to Improve</h3>
+
+                <ul>
+
+                    <li>✔ Improve your credit score.</li>
+
+                    <li>✔ Increase your annual income.</li>
+
+                    <li>✔ Reduce existing loan liabilities.</li>
+
+                    <li>✔ Maintain stable employment.</li>
+
+                </ul>
+
+            </div>
+
+        </div>
+
+        {% else %}
+
+        <div class="result-card warning">
+
+            <div class="result-icon">
+
+                <i class="fa-solid fa-triangle-exclamation"></i>
+
+            </div>
+
+            <h1>Prediction Error</h1>
+
+            <p>
+
+                {{ prediction }}
+
+            </p>
+
+            <p>
+
+                Please enter valid values and try again.
+
+            </p>
+
+        </div>
+
+        {% endif %}
+
+        <div class="buttons">
+
+            <a href="/predict" class="btn">
+
+                <i class="fa-solid fa-repeat"></i>
+
+                Predict Again
+
+            </a>
+
+            <a href="/" class="btn-secondary">
+
+                <i class="fa-solid fa-house"></i>
+
+                Home
+
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
+
+<section class="info-section">
+
+    <h2>Why this prediction?</h2>
+
+    <div class="info-grid">
+
+        <div class="info-card">
+
+            <i class="fa-solid fa-credit-card"></i>
+
+            <h3>Credit Score</h3>
+
+            <p>
+                A higher credit score generally improves the chances of
+                loan approval.
+            </p>
+
+        </div>
+
+        <div class="info-card">
+
+            <i class="fa-solid fa-wallet"></i>
+
+            <h3>Income</h3>
+
+            <p>
+                Stable and higher income increases loan eligibility.
+            </p>
+
+        </div>
+
+        <div class="info-card">
+
+            <i class="fa-solid fa-briefcase"></i>
+
+            <h3>Employment</h3>
+
+            <p>
+                Longer employment duration indicates financial stability.
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+{% endblock %}

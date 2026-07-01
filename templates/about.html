@@ -1,0 +1,232 @@
+{% extends "layout.html" %}
+
+{% block title %}
+About Project
+{% endblock %}
+
+{% block content %}
+
+<section class="page-header">
+    <h1><i class="fa-solid fa-circle-info"></i> About Loan Approval Prediction</h1>
+    <p>
+        Learn how our Machine Learning model predicts loan approval using
+        applicant financial information.
+    </p>
+</section>
+
+<section class="about-container">
+
+    <div class="about-card">
+
+        <h2>Project Overview</h2>
+
+        <p>
+            This Loan Approval Prediction System is a Machine Learning web
+            application developed using Python, Flask and Scikit-Learn.
+            It predicts whether a loan application is likely to be approved
+            based on applicant details such as income, credit score,
+            employment experience and loan amount.
+        </p>
+
+    </div>
+
+    <div class="about-card">
+
+        <h2>Dataset</h2>
+
+        <ul>
+
+            <li>Total Features : <strong>7</strong></li>
+
+            <li>Target Variable : <strong>Loan Approved</strong></li>
+
+            <li>Data Cleaning : Missing Values & Outlier Removal</li>
+
+            <li>Encoding : Label Encoding</li>
+
+            <li>Train-Test Split : 80% / 20%</li>
+
+        </ul>
+
+    </div>
+
+</section>
+
+<section class="workflow-section">
+
+    <h2>Project Workflow</h2>
+
+    <div class="workflow-grid">
+
+        <div class="workflow-card">
+
+            <i class="fa-solid fa-database"></i>
+
+            <h3>Data Collection</h3>
+
+            <p>
+                Loan applicant data is collected from the dataset.
+            </p>
+
+        </div>
+
+        <div class="workflow-card">
+
+            <i class="fa-solid fa-broom"></i>
+
+            <h3>Data Cleaning</h3>
+
+            <p>
+                Missing values, duplicates and outliers are removed.
+            </p>
+
+        </div>
+
+        <div class="workflow-card">
+
+            <i class="fa-solid fa-code"></i>
+
+            <h3>Feature Encoding</h3>
+
+            <p>
+                Categorical values are converted into numerical values.
+            </p>
+
+        </div>
+
+        <div class="workflow-card">
+
+            <i class="fa-solid fa-brain"></i>
+
+            <h3>Model Training</h3>
+
+            <p>
+                Random Forest Classifier is trained using cleaned data.
+            </p>
+
+        </div>
+
+        <div class="workflow-card">
+
+            <i class="fa-solid fa-chart-column"></i>
+
+            <h3>Prediction</h3>
+
+            <p>
+                Model predicts whether the loan will be approved.
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+<section class="algorithm-section">
+
+    <h2>Machine Learning Algorithm</h2>
+
+    <div class="algorithm-card">
+
+        <i class="fa-solid fa-tree"></i>
+
+        <h3>Random Forest Classifier</h3>
+
+        <p>
+
+            Random Forest is an ensemble machine learning algorithm that
+            builds multiple decision trees and combines their predictions.
+            It provides better accuracy, reduces overfitting and performs
+            well for classification problems like loan approval prediction.
+
+        </p>
+
+    </div>
+
+</section>
+
+<section class="technology-section">
+
+    <h2>Technology Stack</h2>
+
+    <div class="tech-grid">
+
+        <div class="tech-card">
+
+            <i class="fab fa-python"></i>
+
+            <h3>Python</h3>
+
+        </div>
+
+        <div class="tech-card">
+
+            <i class="fa-solid fa-flask"></i>
+
+            <h3>Flask</h3>
+
+        </div>
+
+        <div class="tech-card">
+
+            <i class="fa-solid fa-database"></i>
+
+            <h3>Pandas</h3>
+
+        </div>
+
+        <div class="tech-card">
+
+            <i class="fa-solid fa-chart-line"></i>
+
+            <h3>Scikit-Learn</h3>
+
+        </div>
+
+        <div class="tech-card">
+
+            <i class="fab fa-html5"></i>
+
+            <h3>HTML5</h3>
+
+        </div>
+
+        <div class="tech-card">
+
+            <i class="fab fa-css3-alt"></i>
+
+            <h3>CSS3</h3>
+
+        </div>
+
+    </div>
+
+</section>
+
+<section class="developer-section">
+
+    <div class="developer-card">
+
+        <h2>Developer</h2>
+
+        <h3>Vidyanand Mahto</h3>
+
+        <p>
+
+            Engineering Student | AI & Machine Learning Enthusiast
+
+        </p>
+
+        <p>
+
+            This project demonstrates the practical implementation of
+            Machine Learning with Flask to build an interactive loan
+            approval prediction system.
+
+        </p>
+
+    </div>
+
+</section>
+
+{% endblock %}

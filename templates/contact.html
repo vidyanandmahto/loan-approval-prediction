@@ -1,0 +1,222 @@
+{% extends "layout.html" %}
+
+{% block title %}
+Contact Us
+{% endblock %}
+
+{% block content %}
+
+<section class="page-header">
+
+    <h1>
+        <i class="fa-solid fa-envelope"></i>
+        Contact Us
+    </h1>
+
+    <p>
+        We'd love to hear from you. Feel free to reach out with your
+        questions, suggestions or feedback.
+    </p>
+
+</section>
+
+<section class="contact-section">
+
+    <div class="contact-container">
+
+        <!-- Contact Information -->
+
+        <div class="contact-info">
+
+            <h2>Get In Touch</h2>
+
+            <p>
+                This project demonstrates deployment of a Machine Learning
+                model using Flask.
+            </p>
+
+            <div class="contact-item">
+
+                <i class="fa-solid fa-user"></i>
+
+                <div>
+
+                    <h3>Developer</h3>
+
+                    <p>Vidyanand Mahto</p>
+
+                </div>
+
+            </div>
+
+            <div class="contact-item">
+
+                <i class="fa-solid fa-envelope"></i>
+
+                <div>
+
+                    <h3>Email</h3>
+
+                    <p>your_email@example.com</p>
+
+                </div>
+
+            </div>
+
+            <div class="contact-item">
+
+                <i class="fa-solid fa-location-dot"></i>
+
+                <div>
+
+                    <h3>Location</h3>
+
+                    <p>India</p>
+
+                </div>
+
+            </div>
+
+            <div class="contact-item">
+
+                <i class="fa-solid fa-code"></i>
+
+                <div>
+
+                    <h3>Technology</h3>
+
+                    <p>Python • Flask • Machine Learning</p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- Contact Form -->
+
+        <div class="contact-form">
+
+            <h2>Send a Message</h2>
+
+            <form>
+
+                <div class="input-box">
+
+                    <label>Full Name</label>
+
+                    <input
+                        type="text"
+                        placeholder="Enter your name"
+                        required>
+
+                </div>
+
+                <div class="input-box">
+
+                    <label>Email Address</label>
+
+                    <input
+                        type="email"
+                        placeholder="Enter your email"
+                        required>
+
+                </div>
+
+                <div class="input-box">
+
+                    <label>Subject</label>
+
+                    <input
+                        type="text"
+                        placeholder="Enter subject"
+                        required>
+
+                </div>
+
+                <div class="input-box">
+
+                    <label>Message</label>
+
+                    <textarea
+                        rows="6"
+                        placeholder="Write your message..."
+                        required></textarea>
+
+                </div>
+
+                <button type="submit" class="btn">
+
+                    <i class="fa-solid fa-paper-plane"></i>
+
+                    Send Message
+
+                </button>
+
+            </form>
+
+        </div>
+
+    </div>
+
+</section>
+
+<section class="social-section">
+
+    <h2>Connect With Me</h2>
+
+    <div class="social-grid">
+
+        <a href="#" class="social-card">
+
+            <i class="fab fa-github"></i>
+
+            <h3>GitHub</h3>
+
+        </a>
+
+        <a href="#" class="social-card">
+
+            <i class="fab fa-linkedin"></i>
+
+            <h3>LinkedIn</h3>
+
+        </a>
+
+        <a href="#" class="social-card">
+
+            <i class="fab fa-instagram"></i>
+
+            <h3>Instagram</h3>
+
+        </a>
+
+        <a href="#" class="social-card">
+
+            <i class="fa-solid fa-globe"></i>
+
+            <h3>Portfolio</h3>
+
+        </a>
+
+    </div>
+
+</section>
+
+<section class="cta">
+
+    <h2>Ready to Try the Loan Predictor?</h2>
+
+    <p>
+        Go back to the prediction page and test the Machine Learning model.
+    </p>
+
+    <a href="/predict" class="btn">
+
+        Predict Loan
+
+    </a>
+
+</section>
+
+{% endblock %}

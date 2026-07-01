@@ -1,0 +1,306 @@
+{% extends "layout.html" %}
+
+{% block title %}
+Loan Approval Prediction
+{% endblock %}
+
+{% block content %}
+
+<section class="hero">
+
+    <div class="hero-left">
+
+        <h1>AI Powered Loan Approval Prediction</h1>
+
+        <p>
+            Predict whether a loan is likely to be approved using our
+            Machine Learning model based on Random Forest Classifier.
+            Fast, secure and accurate predictions.
+        </p>
+
+        <div class="hero-buttons">
+
+            <a href="/predict" class="btn">
+                Predict Loan
+            </a>
+
+            <a href="/about" class="btn-secondary">
+                Learn More
+            </a>
+
+        </div>
+
+    </div>
+
+    <div class="hero-right">
+
+        <img src="{{ url_for('static', filename='images/loan.png') }}"
+             alt="Loan">
+
+    </div>
+
+</section>
+
+<section class="stats">
+
+    <div class="card">
+
+        <i class="fa-solid fa-user-check"></i>
+
+        <h2>95%</h2>
+
+        <p>Prediction Accuracy</p>
+
+    </div>
+
+    <div class="card">
+
+        <i class="fa-solid fa-clock"></i>
+
+        <h2>1 sec</h2>
+
+        <p>Fast Prediction</p>
+
+    </div>
+
+    <div class="card">
+
+        <i class="fa-solid fa-shield-halved"></i>
+
+        <h2>100%</h2>
+
+        <p>Secure Processing</p>
+
+    </div>
+
+    <div class="card">
+
+        <i class="fa-solid fa-brain"></i>
+
+        <h2>AI</h2>
+
+        <p>Random Forest Model</p>
+
+    </div>
+
+</section>
+
+<section class="about-home">
+
+    <h2>About This Project</h2>
+
+    <p>
+
+        Loan Approval Prediction is a Machine Learning based web
+        application that predicts whether a customer is eligible for
+        loan approval based on important financial factors.
+
+    </p>
+
+</section>
+
+<section class="features-home">
+
+    <h2>Why Choose Our System?</h2>
+
+    <div class="feature-grid">
+
+        <div class="feature-card">
+
+            <i class="fa-solid fa-bolt"></i>
+
+            <h3>Fast Prediction</h3>
+
+            <p>
+                Get instant results within seconds.
+            </p>
+
+        </div>
+
+        <div class="feature-card">
+
+            <i class="fa-solid fa-lock"></i>
+
+            <h3>Secure</h3>
+
+            <p>
+                User data remains private and secure.
+            </p>
+
+        </div>
+
+        <div class="feature-card">
+
+            <i class="fa-solid fa-chart-line"></i>
+
+            <h3>High Accuracy</h3>
+
+            <p>
+                Trained using Random Forest Classifier.
+            </p>
+
+        </div>
+
+        <div class="feature-card">
+
+            <i class="fa-solid fa-mobile-screen"></i>
+
+            <h3>Responsive</h3>
+
+            <p>
+                Works perfectly on desktop and mobile.
+            </p>
+
+        </div>
+
+        <div class="feature-card">
+
+            <i class="fa-solid fa-microchip"></i>
+
+            <h3>AI Powered</h3>
+
+            <p>
+                Machine Learning driven decision support.
+            </p>
+
+        </div>
+
+        <div class="feature-card">
+
+            <i class="fa-solid fa-thumbs-up"></i>
+
+            <h3>User Friendly</h3>
+
+            <p>
+                Clean interface with simple navigation.
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+<section class="workflow">
+
+    <h2>How It Works</h2>
+
+    <div class="steps">
+
+        <div class="step">
+
+            <span>1</span>
+
+            <h3>Enter Details</h3>
+
+            <p>
+                Fill all applicant details.
+            </p>
+
+        </div>
+
+        <div class="step">
+
+            <span>2</span>
+
+            <h3>AI Analysis</h3>
+
+            <p>
+                Random Forest processes the data.
+            </p>
+
+        </div>
+
+        <div class="step">
+
+            <span>3</span>
+
+            <h3>Prediction</h3>
+
+            <p>
+                Loan Approved or Rejected instantly.
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+<section class="technology">
+
+    <h2>Technology Stack</h2>
+
+    <div class="tech-grid">
+
+        <div class="tech-card">
+
+            <i class="fab fa-python"></i>
+
+            <h3>Python</h3>
+
+        </div>
+
+        <div class="tech-card">
+
+            <i class="fa-solid fa-flask"></i>
+
+            <h3>Flask</h3>
+
+        </div>
+
+        <div class="tech-card">
+
+            <i class="fa-solid fa-database"></i>
+
+            <h3>Pandas</h3>
+
+        </div>
+
+        <div class="tech-card">
+
+            <i class="fa-solid fa-brain"></i>
+
+            <h3>Scikit-Learn</h3>
+
+        </div>
+
+        <div class="tech-card">
+
+            <i class="fab fa-html5"></i>
+
+            <h3>HTML5</h3>
+
+        </div>
+
+        <div class="tech-card">
+
+            <i class="fab fa-css3-alt"></i>
+
+            <h3>CSS3</h3>
+
+        </div>
+
+    </div>
+
+</section>
+
+<section class="cta">
+
+    <h2>Ready to Check Your Loan Eligibility?</h2>
+
+    <p>
+
+        Click below to start prediction using AI.
+
+    </p>
+
+    <a href="/predict" class="btn">
+
+        Start Prediction
+
+    </a>
+
+</section>
+
+{% endblock %}
